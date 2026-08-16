@@ -3,7 +3,6 @@ import Typography from '@mui/material/Typography'
 import CardContent from '@mui/material/CardContent'
 import Chip from '@mui/material/Chip'
 import SchoolIcon from '@mui/icons-material/School'
-import StarIcon from '@mui/icons-material/Star'
 import SectionTitle from './SectionTitle'
 import GlassCard from './effects/GlassCard'
 import { resumeData } from '../data/resume'
@@ -44,12 +43,6 @@ export default function Education() {
                     color="primary"
                     sx={{ fontSize: '0.75rem' }}
                   />
-                  <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.5 }}>
-                    <StarIcon sx={{ fontSize: 14, color: 'var(--theme-secondary)' }} />
-                    <Typography variant="caption" sx={{ color: 'var(--theme-secondary)', fontWeight: 600 }}>
-                      GPA {edu.gpa}
-                    </Typography>
-                  </Box>
                 </Box>
               </Box>
             </CardContent>

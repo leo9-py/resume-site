@@ -392,7 +392,7 @@ export default function Header() {
           <ContactItem icon={<PhoneIcon fontSize="small" />} label={contact.phone} href={`tel:${contact.phone}`} tooltip="Phone" isDark={isDark} accentRgb={accentRgb} />
           <ContactItem icon={<GitHubIcon fontSize="small" />} label={contact.github} href={contact.githubUrl} tooltip="GitHub" external isDark={isDark} accentRgb={accentRgb} />
           <ContactItem icon={<LinkedInIcon fontSize="small" />} label={contact.linkedin} href={contact.linkedinUrl} tooltip="LinkedIn" external isDark={isDark} accentRgb={accentRgb} />
-          <ContactItem icon={<LocationOnIcon fontSize="small" />} label={contact.location} href="https://www.google.com/maps/place/Texas,+USA" tooltip="Location" external isDark={isDark} accentRgb={accentRgb} />
+          <ContactItem icon={<LocationOnIcon fontSize="small" />} label={contact.location} href="https://www.google.com/maps/place/Flower+Mound,+TX" tooltip="Location" external isDark={isDark} accentRgb={accentRgb} />
         </Box>
       </Box>
       </Box>
